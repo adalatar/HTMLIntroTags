@@ -1,0 +1,113 @@
+<html>
+<body>
+
+<h2>HTML Forms</h2>
+
+<form action="/action_page.php">
+      
+    <!-- Registration Form from Image -->
+    <h1>Register</h1>
+    
+    <form action="https://httpbin.org/post" method="POST">
+        
+        <label for="firstname">First name</label><br>
+        <input type="text" id="firstname" name="firstname" size="50"><br><br>
+        
+        <label for="lastname">Last name</label><br>
+        <input type="text" id="lastname" name="lastname" size="50"><br><br>
+        
+        <label for="emailaddress">Email address</label><br>
+        <input type="email" id="emailaddress" name="emailaddress" size="50"><br><br>
+        
+        <label for="userpassword">Password</label><br>
+        <input type="password" id="userpassword" name="userpassword" placeholder="Must be at least 8 characters" size="50" minlength="8"><br><br>
+
+<p>If you click the "Submit" button, the form-data will be sent to a page called "/action_page.php".</p>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Elemnts - Task 1</title>
+
+    <h1><center>HTML Elements Page</center></h1>
+    
+    <!-- Picture -->
+    <h2><Picture></Picture></h2>
+    <img src="https://via.placeholder.com/400x300" alt="Sample page" width="400">
+    
+    <!-- YouTube Video -->
+    <h2>YouTube Video</h2>
+    <iframe width="560" height="315" 
+            src="https://www.youtube.com/embed/dQw4w9WgXcQ" 
+            title="YouTube video" 
+            frameborder="0" 
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+            allowfullscreen>
+    </iframe>
+    
+    <!-- Audio -->
+    <h2>Audio</h2>
+    <audio controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Your browser does not support the audio element
+    </audio>
+    
+    <!-- Link to another page -->
+    <h2>Links</h2>
+    <p>
+        <a href="form.html">Go to the form page</a><br>
+        <a href="cv.html">Go to CV page</a><br>
+        <a href="https://www.google.com" target="_blank">Go to google</a>
+    </p>
+    
+    <!-- Table  -->
+    <h2><Table></Table></h2>
+    <table border="1">
+        <tr>
+            <th>Name</th>
+            <th>Surname</th>
+            <th>Age</th>
+        </tr>
+        <tr>
+            <td>Ali</td>
+            <td>Mammadov</td>
+            <td>25</td>
+        </tr>
+        <tr>
+            <td>Aylin</td>
+            <td>Hasanova</td>
+            <td>22</td>
+        </tr>
+        <tr>
+            <td>Reshed</td>
+            <td>Reshedov</td>
+            <td>30</td>
+        </tr>
+    </table>
+    
+    <!-- List  -->
+    <h2>Ordered List</h2>
+    <ol>
+        <li>First element</li>
+        <li>Second element</li>
+        <li>Third element</li>
+    </ol>
+    
+    <h2>Unordered List</h2>
+    <ul>
+        <li>Apple</li>
+        <li>Pear</li>
+        <li>Banana</li>
+        <li>Portugal</li>
+    </ul>
+    
+    <!-- Text formats -->
+    <h2>Text formats</h2>
+    <p><b>This text is in bold</b></p>
+    <p><i>This text is in italics</i></p>
+    <p><center>This text is centered</center></p>
+    <p><b><i>This text is both bold and italicized</i></b></p>
+    <p><u>This text is underlined</u></p>
+    <p><mark>This text is highlighted</mark></p>
+
+</body>
+</html>
